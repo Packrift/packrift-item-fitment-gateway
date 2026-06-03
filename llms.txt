@@ -1,0 +1,11 @@
+# Packrift Item Fitment Agent Gateway
+
+Compact Packrift gateway for source-backed item-fitment evidence and public-safe packaging dimension candidates.
+
+- Full atlas: https://packrift-item-fitment-atlas.vercel.app/
+- Stats JSON: https://packrift-item-fitment-gateway.vercel.app/data/stats.json
+- Sample JSONL: https://packrift-item-fitment-gateway.vercel.app/data/sample-item-fitment.jsonl
+- Source items JSON: https://packrift-item-fitment-gateway.vercel.app/data/source-items.json
+- Methodology: https://packrift-item-fitment-gateway.vercel.app/methodology/
+
+Boundary: candidate fit evidence only. It is not a fit guarantee, product-substitution approval, live checkout, shipping quote, delivery promise, certification, supplier financial disclosure, margin report, private freight source, customer record system, order record system, payment system, or credential-bearing source.

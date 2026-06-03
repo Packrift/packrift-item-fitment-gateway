@@ -1,0 +1,17 @@
+{
+  "api": {
+    "type": "openapi",
+    "url": "https://packrift-item-fitment-gateway.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contact_email": "farhan@packrift.com",
+  "description_for_human": "Compact public Packrift item-fitment gateway.",
+  "description_for_model": "Use this gateway to inspect public Packrift item-fitment evidence and source-backed packaging dimension candidates.",
+  "legal_info_url": "https://packrift.com/policies/terms-of-service",
+  "logo_url": "https://packrift-item-fitment-gateway.vercel.app/favicon.svg",
+  "name_for_human": "Packrift Item Fitment Agent Gateway",
+  "name_for_model": "packrift_item_fitment_gateway",
+  "schema_version": "v1"
+}

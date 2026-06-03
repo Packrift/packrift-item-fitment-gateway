@@ -1,0 +1,13 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "title": "Packrift Item Fitment Agent Gateway",
+  "description": "Compact Packrift item-fitment public gateway.",
+  "landingPage": "https://packrift-item-fitment-gateway.vercel.app/",
+  "distribution": [
+    {
+      "@type": "Distribution",
+      "downloadURL": "https://packrift-item-fitment-gateway.vercel.app/data/stats.json"
+    }
+  ]
+}

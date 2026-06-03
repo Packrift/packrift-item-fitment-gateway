@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: "Packrift Item Fitment Agent Gateway"
+authors:
+  - name: "Packrift LLC"
+url: "https://packrift-item-fitment-gateway.vercel.app/"
+date-released: "2026-06-02"

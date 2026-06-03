@@ -1,0 +1,8 @@
+.vercel/
+STATUS-*.md
+swh-*.json
+swh-raw-*.md
+public-route-verification-*.json
+post-publish-*.json
+local-qa.json
+build-summary.json

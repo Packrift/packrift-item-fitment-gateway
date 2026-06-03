@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Packrift Item Fitment Agent Gateway</title>
+  <meta name="description" content="A compact Packrift agent gateway for source-backed item fitment and public-safe packaging dimension candidates.">
+  <link rel="canonical" href="https://packrift-item-fitment-gateway.vercel.app/">
+  <link rel="alternate" type="text/plain" href="https://packrift-item-fitment-gateway.vercel.app/llms.txt">
+  <link rel="alternate" type="application/json" href="https://packrift-item-fitment-gateway.vercel.app/agent-manifest.json">
+  <link rel="alternate" type="application/json" href="https://packrift-item-fitment-gateway.vercel.app/openapi.json">
+  <style>
+    :root { color-scheme: light; --ink:#17222b; --muted:#53616d; --line:#d7dde5; --bg:#f7f8fa; --panel:#fff; --accent:#206d63; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+    header, main, footer { max-width:1120px; margin:0 auto; padding:28px; }
+    header { padding-top:42px; }
+    h1 { font-size:34px; line-height:1.08; margin:0 0 12px; letter-spacing:0; }
+    h2 { font-size:21px; margin:0 0 12px; }
+    p { color:var(--muted); max-width:900px; }
+    a { color:var(--accent); }
+    .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:24px 0; }
+    .stat { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px; min-height:82px; }
+    .stat strong { display:block; font-size:26px; color:var(--ink); }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .links a { border:1px solid var(--line); border-radius:6px; padding:8px 10px; background:#fff; text-decoration:none; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px; margin:20px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; border-bottom:1px solid var(--line); padding:8px; vertical-align:top; }
+    th { color:#2e3b46; }
+    @media (max-width:760px) { header, main, footer { padding:20px; } .stats, .grid { grid-template-columns:1fr; } h1 { font-size:28px; } table { font-size:13px; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Packrift Item Fitment Agent Gateway","description":"Compact Packrift gateway for source-backed item-fitment evidence and public-safe packaging dimension candidates.","url":"https://packrift-item-fitment-gateway.vercel.app/","creator":{"@type":"Organization","name":"Packrift LLC","url":"https://packrift.com/"},"isBasedOn":"https://packrift-item-fitment-atlas.vercel.app/","dateModified":"2026-06-03T02:56:41Z","variableMeasured":["source-backed item dimensions","required product dimensions with clearance","public Packrift product dimensions","fit volume ratio","max side slack","product family","product type"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://packrift-item-fitment-gateway.vercel.app/data/stats.json"},{"@type":"DataDownload","encodingFormat":"application/x-ndjson","contentUrl":"https://packrift-item-fitment-gateway.vercel.app/data/sample-item-fitment.jsonl"},{"@type":"DataDownload","encodingFormat":"text/html","contentUrl":"https://packrift-item-fitment-atlas.vercel.app/"}],"measurementTechnique":"Static fitment evidence from approved source item dimensions and public-safe Packrift product dimensions."}</script>
+</head>
+<body>
+  <header>
+    <h1>Packrift Item Fitment Agent Gateway</h1>
+    <p>Compact host-level gateway for the verified Packrift Source-Backed Item Fitment Atlas. It gives agents a small public map of source item dimensions, clearance logic, candidate Packrift package dimensions, and fit evidence without copying the full 4,070-URL atlas.</p>
+    <div class="links">
+      <a href="https://packrift-item-fitment-atlas.vercel.app/">Full atlas</a>
+      <a href="/methodology/">Methodology</a>
+      <a href="/llms.txt">llms.txt</a>
+      <a href="/agent-manifest.json">Agent Manifest</a>
+      <a href="/openapi.json">OpenAPI</a>
+      <a href="/data/stats.json">Stats JSON</a>
+      <a href="/data/sample-item-fitment.jsonl">Sample JSONL</a>
+    </div>
+  </header>
+  <main>
+    <div class="stats">
+      <div class="stat"><strong>15</strong>source-backed item types</div>
+      <div class="stat"><strong>3,000</strong>published fit records</div>
+      <div class="stat"><strong>2,509</strong>public Packrift products</div>
+      <div class="stat"><strong>4,070</strong>full-atlas URLs</div>
+    </div>
+    <section class="panel">
+      <h2>Sample Fitment Evidence</h2>
+      <table><thead><tr><th>Packrift SKU</th><th>Item</th><th>Family</th><th>Product Type</th><th>Volume Ratio</th><th>Max Slack In</th><th>Evidence</th></tr></thead><tbody><tr><td><a href="https://packrift.com/products/15x12x3-ect-32-kraft-corrugated-boxes-flat-ship-bundle-of-25">15123</a></td><td>framed prints</td><td>boxes</td><td>Boxes - Corrugated</td><td>1.0</td><td></td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/framed-prints-15123/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/7x5x3-ect-32-kraft-corrugated-boxes-25-pack-bundle">753</a></td><td>hardware kits</td><td>boxes</td><td>Boxes - Corrugated</td><td>1.0</td><td></td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/hardware-kits-753/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/9x7x3-ect-32-kraft-corrugated-boxes-shallow-depth-shipping-bundle-of-25">973</a></td><td>sample kits</td><td>boxes</td><td>Boxes - Corrugated</td><td>1.0</td><td></td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/sample-kits-973/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/10x7x3-ect-32-kraft-corrugated-boxes-shallow-depth-shipping-bundle-of-25">1073</a></td><td>hardcover books</td><td>boxes</td><td>Boxes - Corrugated</td><td>1.2</td><td>0.5</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/hardcover-books-1073/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/10x7x3-ect-32-white-corrugated-mailers-crush-resistant-50-bundle">M1073</a></td><td>hardcover books</td><td>mailers</td><td>Boxes - Mailers</td><td>1.2</td><td>0.5</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/hardcover-books-m1073/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/10x7x3-kraft-corrugated-mailers-ect-32-b-crush-resistant-bundle-of-50">M1073K</a></td><td>hardcover books</td><td>mailers</td><td>Boxes - Mailers</td><td>1.2</td><td>0.5</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/hardcover-books-m1073k/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/13x10x2-ect-32-kraft-corrugated-boxes-shallow-depth-shipping-bundle-of-25">13102</a></td><td>laptop 13</td><td>boxes</td><td>Boxes - Corrugated</td><td>1.4716</td><td>0.56</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/laptop-13-13102/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/11-5-x-8-5-x-1-625-kraft-apparel-boxes-recycled-case-of-100">AB11081K</a></td><td>comic books</td><td>boxes</td><td>Chipboard Cartons</td><td>1.4032</td><td>0.625</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/comic-books-ab11081k/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/11-5-x-8-5-x-1-625-kraft-apparel-boxes-recycled-case-of-100">AB11081K</a></td><td>tablets</td><td>boxes</td><td>Chipboard Cartons</td><td>1.4252</td><td>0.71</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/tablets-ab11081k/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/8-5x11x2-gray-leatherette-set-up-cartons-pre-assembled-case-of-40">LH2</a></td><td>tablets</td><td>boxes</td><td>Chipboard Cartons</td><td>1.6778</td><td>0.72</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/tablets-lh2/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/11-1-8-x-8-5-8-x-2-white-corrugated-easy-fold-mailers-50-pack">M1BK</a></td><td>tablets</td><td>mailers</td><td>Boxes - Mailers</td><td>1.7218</td><td>0.72</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/tablets-m1bk/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/11-1-8-x-2-x-8-3-4-ect-32-self-seal-side-loading-box-ai-bundle-of-25">1128SSFOL</a></td><td>tablets</td><td>boxes</td><td>Boxes - Corrugated</td><td>1.7468</td><td>0.72</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/tablets-1128ssfol/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/11-1-8x8-3-4x2-white-corrugated-cd-literature-mailers-bundle-of-50">CDLM1182</a></td><td>tablets</td><td>mailers</td><td>Boxes - Mailers</td><td>1.7468</td><td>0.72</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/tablets-cdlm1182/">atlas row</a></td></tr>
+<tr><td><a href="https://packrift.com/products/11-1-8-x-8-3-4-x-2-white-corrugated-dvd-literature-mailer-kit-self-seal-50-pack">DLM1182</a></td><td>tablets</td><td>mailers</td><td>Boxes - Mailers</td><td>1.7468</td><td>0.72</td><td><a href="https://packrift-item-fitment-atlas.vercel.app/fit-records/tablets-dlm1182/">atlas row</a></td></tr></tbody></table>
+    </section>
+    <section class="grid">
+      <div class="panel"><h2>Product Families</h2><table><tr><th>Boxes</th><td>11,914</td></tr>
+<tr><th>Mailers</th><td>1,448</td></tr>
+<tr><th>Poly Bags</th><td>109</td></tr></table></div>
+      <div class="panel"><h2>Product Types</h2><table><tr><th>Boxes - Corrugated</th><td>11,330</td></tr>
+<tr><th>Boxes - Mailers</th><td>1,209</td></tr>
+<tr><th>Bins, Shelving &amp; Storage</th><td>352</td></tr>
+<tr><th>Envelopes &amp; Mailers</th><td>239</td></tr>
+<tr><th>Chipboard Cartons</th><td>163</td></tr>
+<tr><th>Bags - Poly</th><td>103</td></tr>
+<tr><th>Bubble, Foam &amp; Cushioning</th><td>69</td></tr>
+<tr><th>Papers, Newsprint &amp; Tissue</th><td>5</td></tr>
+<tr><th>Facilities Maintenance</th><td>1</td></tr></table></div>
+      <div class="panel"><h2>Dimension Bands</h2><table><tr><th>12 To 23 In</th><td>7,297</td></tr>
+<tr><th>24 To 47 In</th><td>4,856</td></tr>
+<tr><th>6 To 11 In</th><td>736</td></tr>
+<tr><th>48 Plus In</th><td>582</td></tr></table></div>
+      <div class="panel"><h2>Slack Bands</h2><table><tr><th>4 Plus In Slack</th><td>12,185</td></tr>
+<tr><th>2 To 4 In Slack</th><td>974</td></tr>
+<tr><th>1 To 2 In Slack</th><td>250</td></tr>
+<tr><th>Under 1 In Slack</th><td>62</td></tr></table></div>
+    </section>
+    <section class="panel">
+      <h2>Source Item Pages</h2>
+      <table><thead><tr><th>Item</th><th>Source</th><th>Fit Records</th><th>Tight Candidates</th><th>Gateway</th></tr></thead><tbody><tr><td>Seven_Inch_Records</td><td>Vinyl Club record size guide</td><td>1,253</td><td>16</td><td><a href="/items/seven-inch-records/">gateway item</a></td></tr>
+<tr><td>Hardcover_Books</td><td>Amazon KDP trim size help</td><td>1,234</td><td>54</td><td><a href="/items/hardcover-books/">gateway item</a></td></tr>
+<tr><td>Comic_Books</td><td>BCW regular comic backing board dimensions</td><td>1,216</td><td>30</td><td><a href="/items/comic-books/">gateway item</a></td></tr>
+<tr><td>Tablets</td><td>Apple iPad 11-inch technical specifications</td><td>1,209</td><td>48</td><td><a href="/items/tablets/">gateway item</a></td></tr>
+<tr><td>Hardware_Kits</td><td>Uline 6 x 4 x 2 Indestructo mailer small-parts use</td><td>1,128</td><td>31</td><td><a href="/items/hardware-kits/">gateway item</a></td></tr>
+<tr><td>Dental_Supply_Kits</td><td>Tess Oral Health build-a-kit box dimensions</td><td>1,097</td><td>3</td><td><a href="/items/dental-supply-kits/">gateway item</a></td></tr>
+<tr><td>Sample_Kits</td><td>Printing Ideas 8 x 6 x 2 mailer box sample-kit use</td><td>1,023</td><td>18</td><td><a href="/items/sample-kits/">gateway item</a></td></tr>
+<tr><td>Candle_Jars_12Oz</td><td>LOM Glassworks candle jar size guide</td><td>993</td><td>12</td><td><a href="/items/candle-jars-12oz/">gateway item</a></td></tr>
+<tr><td>Folded_Apparel</td><td>Plus Packaging poly mailer measurement guide</td><td>920</td><td>23</td><td><a href="/items/folded-apparel/">gateway item</a></td></tr>
+<tr><td>Laptop_13</td><td>Apple MacBook Air technical specifications</td><td>807</td><td>5</td><td><a href="/items/laptop-13/">gateway item</a></td></tr>
+<tr><td>Laptop_15</td><td>Apple MacBook Air technical specifications</td><td>676</td><td>5</td><td><a href="/items/laptop-15/">gateway item</a></td></tr>
+<tr><td>Framed_Prints</td><td>FrameSize standard frame size chart</td><td>633</td><td>9</td><td><a href="/items/framed-prints/">gateway item</a></td></tr>
+<tr><td>Vinyl_Lps</td><td>Sound Matters vinyl record dimensions guide</td><td>525</td><td>6</td><td><a href="/items/vinyl-lps/">gateway item</a></td></tr>
+<tr><td>Binders</td><td>Bindertek binder dimensions guide</td><td>508</td><td>4</td><td><a href="/items/binders/">gateway item</a></td></tr>
+<tr><td>Photo_Prints</td><td>DNP Hot Folder Print user guide standard print sizes</td><td>249</td><td>48</td><td><a href="/items/photo-prints/">gateway item</a></td></tr></tbody></table>
+    </section>
+    <section>
+      <h2>Boundary</h2>
+      <p>This gateway is static public fitment evidence. It is not a fit guarantee, product-substitution approval, live checkout, shipping quote, delivery promise, certification, safety advice, customer record system, order record system, payment system, supplier financial disclosure, margin report, or private freight source. Measure the packed item, cushioning, closure, and live Packrift product page before purchase.</p>
+    </section>
+  </main>
+  <footer><p>Generated 2026-06-03T02:56:41Z from the verified Packrift public item-fitment atlas snapshot.</p></footer>
+</body>
+</html>

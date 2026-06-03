@@ -1,0 +1,34 @@
+{
+  "info": {
+    "title": "Packrift Item Fitment Agent Gateway",
+    "version": "1.0.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/sample-item-fitment.jsonl": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Sample public-safe item-fitment rows"
+          }
+        },
+        "summary": "Sample item-fitment records"
+      }
+    },
+    "/data/stats.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Packrift item-fitment gateway stats"
+          }
+        },
+        "summary": "Gateway stats"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://packrift-item-fitment-gateway.vercel.app"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "creators": [
+    {
+      "name": "Packrift LLC"
+    }
+  ],
+  "publicationYear": 2026,
+  "titles": [
+    {
+      "title": "Packrift Item Fitment Agent Gateway"
+    }
+  ],
+  "types": {
+    "resourceTypeGeneral": "Dataset"
+  },
+  "url": "https://packrift-item-fitment-gateway.vercel.app/"
+}

@@ -1,0 +1,23 @@
+{
+  "description": "Compact public Packrift item-fitment gateway.",
+  "homepage": "https://packrift-item-fitment-gateway.vercel.app/",
+  "name": "packrift-item-fitment-gateway",
+  "resources": [
+    {
+      "format": "json",
+      "name": "stats",
+      "path": "data/stats.json"
+    },
+    {
+      "format": "jsonl",
+      "name": "sample-item-fitment",
+      "path": "data/sample-item-fitment.jsonl"
+    },
+    {
+      "format": "json",
+      "name": "source-items",
+      "path": "data/source-items.json"
+    }
+  ],
+  "title": "Packrift Item Fitment Agent Gateway"
+}

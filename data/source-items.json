@@ -1,0 +1,245 @@
+{
+  "binders": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/binders/",
+    "fit_record_count": 508,
+    "source_name": "Bindertek binder dimensions guide",
+    "tight_candidate_count": 4,
+    "top_families": {
+      "boxes": 508
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 7,
+      "Boxes - Corrugated": 497,
+      "Bubble, Foam & Cushioning": 1,
+      "Chipboard Cartons": 3
+    }
+  },
+  "candle_jars_12oz": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/candle_jars_12oz/",
+    "fit_record_count": 993,
+    "source_name": "LOM Glassworks candle jar size guide",
+    "tight_candidate_count": 12,
+    "top_families": {
+      "boxes": 993
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 42,
+      "Boxes - Corrugated": 933,
+      "Chipboard Cartons": 18
+    }
+  },
+  "comic_books": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/comic_books/",
+    "fit_record_count": 1216,
+    "source_name": "BCW regular comic backing board dimensions",
+    "tight_candidate_count": 30,
+    "top_families": {
+      "boxes": 963,
+      "mailers": 253
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 30,
+      "Boxes - Corrugated": 911,
+      "Boxes - Mailers": 208,
+      "Bubble, Foam & Cushioning": 11,
+      "Chipboard Cartons": 11,
+      "Envelopes & Mailers": 45
+    }
+  },
+  "dental_supply_kits": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/dental_supply_kits/",
+    "fit_record_count": 1097,
+    "source_name": "Tess Oral Health build-a-kit box dimensions",
+    "tight_candidate_count": 3,
+    "top_families": {
+      "boxes": 1097
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 50,
+      "Boxes - Corrugated": 1021,
+      "Bubble, Foam & Cushioning": 8,
+      "Chipboard Cartons": 18
+    }
+  },
+  "folded_apparel": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/folded_apparel/",
+    "fit_record_count": 920,
+    "source_name": "Plus Packaging poly mailer measurement guide",
+    "tight_candidate_count": 23,
+    "top_families": {
+      "boxes": 714,
+      "mailers": 97,
+      "poly_bags": 109
+    },
+    "top_product_types": {
+      "Bags - Poly": 103,
+      "Bins, Shelving & Storage": 14,
+      "Boxes - Corrugated": 692,
+      "Boxes - Mailers": 74,
+      "Bubble, Foam & Cushioning": 2,
+      "Chipboard Cartons": 6,
+      "Envelopes & Mailers": 23,
+      "Papers, Newsprint & Tissue": 5
+    }
+  },
+  "framed_prints": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/framed_prints/",
+    "fit_record_count": 633,
+    "source_name": "FrameSize standard frame size chart",
+    "tight_candidate_count": 9,
+    "top_families": {
+      "boxes": 633
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 14,
+      "Boxes - Corrugated": 614,
+      "Bubble, Foam & Cushioning": 1,
+      "Chipboard Cartons": 4
+    }
+  },
+  "hardcover_books": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/hardcover_books/",
+    "fit_record_count": 1234,
+    "source_name": "Amazon KDP trim size help",
+    "tight_candidate_count": 54,
+    "top_families": {
+      "boxes": 1011,
+      "mailers": 223
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 32,
+      "Boxes - Corrugated": 956,
+      "Boxes - Mailers": 194,
+      "Bubble, Foam & Cushioning": 8,
+      "Chipboard Cartons": 15,
+      "Envelopes & Mailers": 29
+    }
+  },
+  "hardware_kits": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/hardware_kits/",
+    "fit_record_count": 1128,
+    "source_name": "Uline 6 x 4 x 2 Indestructo mailer small-parts use",
+    "tight_candidate_count": 31,
+    "top_families": {
+      "boxes": 1128
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 42,
+      "Boxes - Corrugated": 1059,
+      "Bubble, Foam & Cushioning": 4,
+      "Chipboard Cartons": 23
+    }
+  },
+  "laptop_13": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/laptop_13/",
+    "fit_record_count": 807,
+    "source_name": "Apple MacBook Air technical specifications",
+    "tight_candidate_count": 5,
+    "top_families": {
+      "boxes": 807
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 19,
+      "Boxes - Corrugated": 775,
+      "Bubble, Foam & Cushioning": 5,
+      "Chipboard Cartons": 8
+    }
+  },
+  "laptop_15": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/laptop_15/",
+    "fit_record_count": 676,
+    "source_name": "Apple MacBook Air technical specifications",
+    "tight_candidate_count": 5,
+    "top_families": {
+      "boxes": 676
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 14,
+      "Boxes - Corrugated": 653,
+      "Bubble, Foam & Cushioning": 4,
+      "Chipboard Cartons": 5
+    }
+  },
+  "photo_prints": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/photo_prints/",
+    "fit_record_count": 249,
+    "source_name": "DNP Hot Folder Print user guide standard print sizes",
+    "tight_candidate_count": 48,
+    "top_families": {
+      "mailers": 249
+    },
+    "top_product_types": {
+      "Boxes - Mailers": 206,
+      "Envelopes & Mailers": 43
+    }
+  },
+  "sample_kits": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/sample_kits/",
+    "fit_record_count": 1023,
+    "source_name": "Printing Ideas 8 x 6 x 2 mailer box sample-kit use",
+    "tight_candidate_count": 18,
+    "top_families": {
+      "boxes": 1023
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 33,
+      "Boxes - Corrugated": 972,
+      "Bubble, Foam & Cushioning": 3,
+      "Chipboard Cartons": 15
+    }
+  },
+  "seven_inch_records": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/seven_inch_records/",
+    "fit_record_count": 1253,
+    "source_name": "Vinyl Club record size guide",
+    "tight_candidate_count": 16,
+    "top_families": {
+      "boxes": 953,
+      "mailers": 300
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 24,
+      "Boxes - Corrugated": 900,
+      "Boxes - Mailers": 255,
+      "Bubble, Foam & Cushioning": 10,
+      "Chipboard Cartons": 19,
+      "Envelopes & Mailers": 45
+    }
+  },
+  "tablets": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/tablets/",
+    "fit_record_count": 1209,
+    "source_name": "Apple iPad 11-inch technical specifications",
+    "tight_candidate_count": 48,
+    "top_families": {
+      "boxes": 933,
+      "mailers": 276
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 24,
+      "Boxes - Corrugated": 885,
+      "Boxes - Mailers": 231,
+      "Bubble, Foam & Cushioning": 9,
+      "Chipboard Cartons": 15,
+      "Envelopes & Mailers": 45
+    }
+  },
+  "vinyl_lps": {
+    "atlas_url": "https://packrift-item-fitment-atlas.vercel.app/items/vinyl_lps/",
+    "fit_record_count": 525,
+    "source_name": "Sound Matters vinyl record dimensions guide",
+    "tight_candidate_count": 6,
+    "top_families": {
+      "boxes": 475,
+      "mailers": 50
+    },
+    "top_product_types": {
+      "Bins, Shelving & Storage": 7,
+      "Boxes - Corrugated": 462,
+      "Boxes - Mailers": 41,
+      "Bubble, Foam & Cushioning": 3,
+      "Chipboard Cartons": 3,
+      "Envelopes & Mailers": 9
+    }
+  }
+}
